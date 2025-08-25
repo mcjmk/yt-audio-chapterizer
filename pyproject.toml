@@ -1,0 +1,31 @@
+[project]
+name = "yt-audio-chapterizer"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "click>=8.2.1",
+    "openai-whisper>=20250625",
+    "rich>=14.1.0",
+    "sentence-transformers>=5.1.0",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = [
+    "E",  # pycodestyle errors
+    "F",  # pyflakes
+    "I",  # isort
+    "B",  # flake8-bugbear
+]
+ignore = []
+
+[dependency-groups]
+dev = [
+    "ruff>=0.12.10",
+    "pre-commit>=4.3.0",
+]
